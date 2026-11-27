@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.1.32210.238
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ElementsNumbering", "ElementsNumbering\ElementsNumbering.csproj", "{03B484B6-A45B-4B33-BBE9-FB45D88E957E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		R2020|Any CPU = R2020|Any CPU
+		R2021|Any CPU = R2021|Any CPU
+		R2024|Any CPU = R2024|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{03B484B6-A45B-4B33-BBE9-FB45D88E957E}.R2020|Any CPU.ActiveCfg = R2020|Any CPU
+		{03B484B6-A45B-4B33-BBE9-FB45D88E957E}.R2020|Any CPU.Build.0 = R2020|Any CPU
+		{03B484B6-A45B-4B33-BBE9-FB45D88E957E}.R2021|Any CPU.ActiveCfg = R2021|Any CPU
+		{03B484B6-A45B-4B33-BBE9-FB45D88E957E}.R2021|Any CPU.Build.0 = R2021|Any CPU
+		{03B484B6-A45B-4B33-BBE9-FB45D88E957E}.R2024|Any CPU.ActiveCfg = R2024|Any CPU
+		{03B484B6-A45B-4B33-BBE9-FB45D88E957E}.R2024|Any CPU.Build.0 = R2024|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {57C6D59C-E5C4-47D3-8035-F24B52F0A15D}
+	EndGlobalSection
+EndGlobal

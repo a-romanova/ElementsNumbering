@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<RevitAddIns>
+	<AddIn Type="Application">
+		<Name>ElementsNumbering</Name>
+		<Assembly>ElementsNumbering_2021.dll</Assembly>
+		<AddInId>ed5e63e4-17d6-4489-bedb-2c38f9c6d4b5</AddInId>
+		<FullClassName>ElementsNumbering.StartClass</FullClassName>
+		<Text>ElementsNumbering</Text>
+		<VendorId>VEID</VendorId>
+		<VendorDescription>Vendor</VendorDescription>
+	</AddIn>
+</RevitAddIns>
