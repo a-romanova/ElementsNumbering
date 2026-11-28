@@ -94,6 +94,8 @@ namespace ElementsNumbering.Models
 
         public void UpdateNewValues()
         {
+            //var sw = Stopwatch.StartNew();
+
             if (_elementsOfCategory?.Elements == null || !_elementsOfCategory.Elements.Any())
                 return;
 
@@ -127,6 +129,8 @@ namespace ElementsNumbering.Models
             }
 
             ValidateNewValues();
+            //var resultTime = sw.ElapsedMilliseconds;
+            //MainWindow.ShowReport("timer", $"Обновление значений при изменении шаблона: {resultTime} мс");
         }
 
         public void ValidateNewValues()

@@ -137,6 +137,7 @@
   <ItemGroup>
     <Compile Include="Command.cs" />
     <Compile Include="Converters\BoolToVisConverter.cs" />
+    <Compile Include="Converters\CategoryToStringConverter.cs" />
     <Compile Include="EventHandlers\ParametersChangeHandler.cs" />
     <Compile Include="Extensions\DocumentExtensions.cs" />
     <Compile Include="Extensions\ElementIdExtension.cs" />

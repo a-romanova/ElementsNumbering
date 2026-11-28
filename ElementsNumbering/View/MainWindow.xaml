@@ -9,6 +9,7 @@
         d:Height="600" d:Width="600" Width="1000" MinWidth="400">
     <Window.Resources>
         <Converters:BoolToVisConverter x:Key="BoolToVisConverter" />
+        <Converters:CategoryToStringConverter x:Key="CategoryConverter" />
     </Window.Resources>
     <Grid>
         <Grid.RowDefinitions>
@@ -45,7 +46,13 @@
             <Label Content="Категория:" />
             <ComboBox Grid.Column="1" Width="200"
                       ItemsSource="{Binding CategoriesList, Mode=OneWay}"
-                      SelectedValue="{Binding SelectedCategory, Mode=TwoWay}" />
+                      SelectedValue="{Binding SelectedCategory, Mode=TwoWay}">
+                <ComboBox.ItemTemplate>
+                    <DataTemplate>
+                        <TextBlock Text="{Binding Converter={StaticResource CategoryConverter}}" />
+                    </DataTemplate>
+                </ComboBox.ItemTemplate>
+            </ComboBox>
 
             <Label Grid.Column="3" Content="Шаблон номера:" />
             <TextBox Grid.Column="4" MinWidth="200"
